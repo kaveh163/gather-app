@@ -1,8 +1,23 @@
-# React + Vite
+# React Event
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React Event is an event discovery and management app. Visitors can browse recently added events, search for events by title, description, or location, and view details such as the date, time, and venue. Users can also create events, edit existing event information, and delete events.
 
-Currently, two official plugins are available:
+The frontend is built with React and Vite. React Router handles navigation, and TanStack Query fetches and caches event data. An Express backend provides the API and stores event data in JSON files.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Run locally
+
+Install and start the backend from the `backend` directory:
+
+```bash
+npm install
+npm start
+```
+
+In a separate terminal, install and start the frontend from the project root:
+
+```bash
+npm install
+npm run dev
+```
+
+The backend listens on port 3000. Vite prints the frontend URL in the terminal when it starts.
